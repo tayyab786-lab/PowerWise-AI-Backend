@@ -27,9 +27,9 @@ if database_url.startswith("postgres://"):
         "postgres://", "postgresql://", 1
     )
 
-if database_url.startswith("postgresql+psycopg://"):
+if database_url.startswith("postgresql+psycopg2://"):
     database_url = database_url.replace(
-        "postgresql+psycopg://",
+        "postgresql+psycopg2://",
         "postgresql://",
         1
     )
