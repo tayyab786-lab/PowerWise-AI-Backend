@@ -27,6 +27,13 @@ if database_url.startswith("postgres://"):
         "postgres://", "postgresql://", 1
     )
 
+if database_url.startswith("postgresql+psycopg://"):
+    database_url = database_url.replace(
+        "postgresql+psycopg://",
+        "postgresql://",
+        1
+    )
+
 app.config["SQLALCHEMY_DATABASE_URI"] = database_url
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
