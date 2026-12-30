@@ -72,12 +72,15 @@ db = SQLAlchemy(app)
 bcrypt = Bcrypt(app)
 jwt = JWTManager(app)
 
-# Allow requests from the OneCompiler website
+# Allow requests from PowerWiseAI website
 CORS(
     app,
     resources={
         r"/*": {
-            "origins": ["https://onecompiler.com"]
+            "origins": [
+                "https://glasspane.pages.dev",
+                "https://onecompiler.com"
+            ]
         }
     }
 )
