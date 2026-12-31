@@ -79,7 +79,8 @@ CORS(
         r"/*": {
             "origins": [
                 "https://glasspane.pages.dev",
-                "https://onecompiler.com"
+                "https://onecompiler.com",
+                "https://powerwiseai-frontend.tayyabrizwana786.workers.dev"
             ]
         }
     }
